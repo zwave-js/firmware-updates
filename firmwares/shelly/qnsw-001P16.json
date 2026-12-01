@@ -14,6 +14,39 @@
 	],
 	"upgrades": [
 		{
+			"version": "14.2",
+			"changelog": "- Fixed Supervision Reports were incorrectly sent, causing slow responses and possible node dead status.\n- Fixed Parameter 117 now resets to 0 immediately before reboot instead of on every device boot.",
+			"region": "australia/new zealand",
+			"files": [
+				{
+					"url": "https://raw.githubusercontent.com/QubinoHelp/Shelly_Wave_FW_OTA/7d93e789ba9c5be1b7b2c6d0acde2690317fda06/Wave_1PM/ANZ/Wave_1PM_800_ANZ_20261123_1058_QNSW-001P16AU_%5Bv14.02%5D_0FE4B35C.gbl",
+					"integrity": "sha256:88ae549fb61b4db5f965b34d2350a00ee1f429832a8ef95f87570b3570b23ad0"
+				}
+			]
+		},
+		{
+			"version": "14.2",
+			"changelog": "- Fixed Supervision Reports were incorrectly sent, causing slow responses and possible node dead status.\n- Fixed Parameter 117 now resets to 0 immediately before reboot instead of on every device boot.",
+			"region": "europe",
+			"files": [
+				{
+					"url": "https://raw.githubusercontent.com/QubinoHelp/Shelly_Wave_FW_OTA/7d93e789ba9c5be1b7b2c6d0acde2690317fda06/Wave_1PM/EU/Wave_1PM_800_EU_LR_20261123_1058_QLSW-001P16EU_%5Bv14.02%5D_EB201890.gbl",
+					"integrity": "sha256:55bd1144ba0d1b8123cb705b0c5cddb251b0fb0e686709ca617be9d3c610a10c"
+				}
+			]
+		},
+		{
+			"version": "14.2",
+			"changelog": "- Fixed Supervision Reports were incorrectly sent, causing slow responses and possible node dead status.\n- Fixed Parameter 117 now resets to 0 immediately before reboot instead of on every device boot.",
+			"region": "usa",
+			"files": [
+				{
+					"url": "https://raw.githubusercontent.com/QubinoHelp/Shelly_Wave_FW_OTA/7d93e789ba9c5be1b7b2c6d0acde2690317fda06/Wave_1PM/US/Wave_1PM_800_US_LR_20261123_1058_QLSW-001P15US_%5Bv14.02%5D_EB201890.gbl",
+					"integrity": "sha256:917d3d82c175925be6e8747baaed7697661494e1d6198ca0a178e2a181b76866"
+				}
+			]
+		},
+		{
 			"version": "14.1",
 			"changelog": "- Corrected Overvoltage threshold to 240+15%V",
 			"region": "australia/new zealand",
