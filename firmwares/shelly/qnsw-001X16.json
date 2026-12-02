@@ -81,7 +81,7 @@
 		},
 		{
 			"version": "13.0",
-			"changelog": "Added - Detached mode\n- Fixed OTA signalisation\n- Fixed Binary report with normally closed\n- Fixed push button inclusion / exclussion\n -other minor fixes",
+			"changelog": "- Added Detached mode\n- Fixed OTA signalisation\n- Fixed Binary report with normally closed\n- Fixed push button inclusion / exclusion\n- Other minor fixes",
 			"region": "europe",
 			"files": [
 				{
