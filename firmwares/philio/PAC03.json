@@ -11,14 +11,14 @@
 	"upgrades": [
 		{
 			"version": "1.11",
-			"changelog": "This modification addresses the issue where the client-side Scene sends four consecutive Commands. This frequency is EU.",
+			"changelog": "This modification addresses the issue where the client-side Scene sends four consecutive Commands.",
 			"region": "europe",
 			"url": "https://philio-technology.squarespace.com/s/PAC03_PLO_EU_V11_3502M_Security-20261127.otz",
 			"integrity": "sha256:7a161139ad628588515686f61a4adabfdc10689807feb1b0af05823ed93cff6a"
 		},
 		{
 			"version": "1.11",
-			"changelog": "This modification addresses the issue where the client-side Scene sends four consecutive Commands. This frequency is KR.",
+			"changelog": "This modification addresses the issue where the client-side Scene sends four consecutive Commands.",
 			"region": "korea",
 			"url": "https://philio-technology.squarespace.com/s/PAC03_PLO_KR_V11_3502M_Security-20261127.otz",
 			"integrity": "sha256:8a47e579276169ba7207595950c17a727e909ccccda7e552f1d7fb21c7e9376e"
