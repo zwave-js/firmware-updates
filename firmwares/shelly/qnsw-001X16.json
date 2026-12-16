@@ -14,6 +14,39 @@
 	],
 	"upgrades": [
 		{
+			"version": "14.1",
+			"changelog": "- Added Parameter 117 \"Device Reboot\" (1 = reboot; value resets to 0).\n- Fixed Supervision Reports, causing slow responses and possible node dead status.\n- Fixed Overheat alarm reporting and automatic clearing.\n- Fixed Root Binary Switch Set could access outside the valid switch array.",
+			"region": "australia/new zealand",
+			"files": [
+				{
+					"url": "https://raw.githubusercontent.com/QubinoHelp/Shelly_Wave_FW_OTA/7d93e789ba9c5be1b7b2c6d0acde2690317fda06/Wave_1/ANZ/Wave_1_800_ANZ_20261119_1459_QLSW-001X16AU_%5Bv14.01%5D_0FE4B35C.gbl",
+					"integrity": "sha256:8d370e84013817114640b04d5d3d41d532e1cb6ef3086c33750846053b3e2372"
+				}
+			]
+		},
+		{
+			"version": "14.1",
+			"changelog": "- Added Parameter 117 \"Device Reboot\" (1 = reboot; value resets to 0).\n- Fixed Supervision Reports, causing slow responses and possible node dead status.\n- Fixed Overheat alarm reporting and automatic clearing.\n- Fixed Root Binary Switch Set could access outside the valid switch array.",
+			"region": "europe",
+			"files": [
+				{
+					"url": "https://raw.githubusercontent.com/QubinoHelp/Shelly_Wave_FW_OTA/7d93e789ba9c5be1b7b2c6d0acde2690317fda06/Wave_1/EU/Wave_1_800_EU_LR_20261119_1459_QLSW-001X16EU_%5Bv14.01%5D_9DD2F96C.gbl",
+					"integrity": "sha256:b923f2ae6a89161dffd748783a5be55a2e5c2bc3e76acfecd9af74c4164e2cad"
+				}
+			]
+		},
+		{
+			"version": "14.1",
+			"changelog": "- Added Parameter 117 \"Device Reboot\" (1 = reboot; value resets to 0).\n- Fixed Supervision Reports, causing slow responses and possible node dead status.\n- Fixed Overheat alarm reporting and automatic clearing.\n- Fixed Root Binary Switch Set could access outside the valid switch array.",
+			"region": "usa",
+			"files": [
+				{
+					"url": "https://raw.githubusercontent.com/QubinoHelp/Shelly_Wave_FW_OTA/7d93e789ba9c5be1b7b2c6d0acde2690317fda06/Wave_1/US/Wave_1_800_US_LR_20261119_1459_QLSW-001X15US_%5Bv14.01%5D_9DD2F96C.gbl",
+					"integrity": "sha256:7baccbfd6c74c713f53f6bffdbfa1abb1f4dcdee9ddb153ca532ff3c78985a93"
+				}
+			]
+		},
+		{
 			"version": "14.0",
 			"changelog": "- SDK with fixed dead node issue",
 			"region": "australia/new zealand",
@@ -48,7 +81,7 @@
 		},
 		{
 			"version": "13.0",
-			"changelog": "Added - Detached mode\n- Fixed OTA signalisation\n- Fixed Binary report with normally closed\n- Fixed push button inclusion / exclussion\n -other minor fixes",
+			"changelog": "- Added Detached mode\n- Fixed OTA signalisation\n- Fixed Binary report with normally closed\n- Fixed push button inclusion / exclusion\n- Other minor fixes",
 			"region": "europe",
 			"files": [
 				{
