@@ -10,14 +10,14 @@
 	],
 	"upgrades": [
 		{
-			"version": "2.2",
+			"version": "2.3",
 			"channel": "beta",
-			"changelog": "- Fixed LED color distortion for some colors at low brightness.\n- Fixed the incorrect mapping of dimming duration (P1-P8).\n- Fixed duration in the Switch Multilevel command.",
+			"changelog": "- Added P165 (Dumb Detection Value). Default: 0. Range: 0–4.\n- Added P166 (Aux Detection Value). Default: 2. Range: 0–4.\n- Added a quick way to cycle through detection test settings: hold Up and press Config 9 times. If Switch Type is Aux, this cycles through Aux Test settings (indicator turns yellow). If Switch Type is Dumb, this cycles through Dumb Test settings (indicator turns purple).\n- Improved the responsiveness of button presses.",
 			"files": [
 				{
 					"target": 0,
-					"url": "https://github.com/InovelliUSA/Firmware/raw/8614a94873c6f582029b128558283ca1217652e2/Red-Series/Z-Wave/VZW31-SN-2-1-Switch/Beta/2.02/VZW31-SN_2.02.gbl",
-					"integrity": "sha256:2446557820b35cd1281a93b16bd8992b3e35a21925ac1e75688810f9313fb58f"
+					"url": "https://github.com/InovelliUSA/Firmware/raw/728aa220095e469ddfe33a8a88811bc396196bab/Red-Series/Z-Wave/VZW31-SN-2-1-Switch/Beta/2.03/VZW31-SN_2.03.gbl",
+					"integrity": "sha256:56bd0606f3835bfec2b4cf606430f5e2aa231dd1dfbed7c5466ac51a193eb9cd"
 				}
 			]
 		},
