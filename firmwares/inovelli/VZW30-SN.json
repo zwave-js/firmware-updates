@@ -1,0 +1,25 @@
+{
+	"devices": [
+		{
+			"brand": "Inovelli",
+			"model": "VZW30-SN",
+			"manufacturerId": "0x031e",
+			"productType": "0x0018",
+			"productId": "0x0001"
+		}
+	],
+	"upgrades": [
+		{
+			"version": "2.1",
+			"channel": "beta",
+			"changelog": "- Optimized power and energy measurement.\n- Reduced the frequency of flash memory writes when operating at high power levels.\n- Improved the response time of the switch buttons.\n- Optimized the LED bar display algorithm.\n- Improved overcurrent protection: the load is automatically turned off, a red LED notification is shown, and the load cannot be turned back on for 30 seconds.\n- Fixed an issue where Parameter 59 (P59) failed to forward the Z-Wave Basic Set command.",
+			"files": [
+				{
+					"target": 0,
+					"url": "https://files.inovelli.com/firmware/VZW30-SN/Beta/2.01/VZW30-SN_2.01.gbl",
+					"integrity": "sha256:3cc0dd62a3556fc1043e15843b6adc678d67d37f44fc1c97ed327095e8f85679"
+				}
+			]
+		}
+	]
+}
