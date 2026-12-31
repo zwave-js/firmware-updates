@@ -1140,10 +1140,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/path-browserify@npm:^1.0.0":
-  version: 1.0.0
-  resolution: "@types/path-browserify@npm:1.0.0"
-  checksum: 10/e3f98ef9638fb75dc7547c3cde5fa86bc5986e38403ec91234abcc7b911e30711af7c6abc674d617d27c4a6c09e7f8e9d77662b1cc45d00d4708d94764202b61
+"@types/path-browserify@npm:^1.0.3":
+  version: 1.0.3
+  resolution: "@types/path-browserify@npm:1.0.3"
+  checksum: 10/f6e77f2e0b86dd0279562da23df16bd089d95fc51bc2aace413fbfb18c2e8dcbf7c5763f951436328c865d0220829c5382fdf7c87d6252c1aa6372588260f6aa
   languageName: node
   linkType: hard
 
@@ -1342,7 +1342,7 @@ __metadata:
     "@types/eslint": "npm:^9.6.1"
     "@types/json-logic-js": "npm:^2.0.1"
     "@types/node": "npm:^22.18.1"
-    "@types/path-browserify": "npm:^1.0.0"
+    "@types/path-browserify": "npm:^1.0.3"
     "@types/semver": "npm:^7.7.1"
     "@types/source-map-support": "npm:^0.5.10"
     "@typescript-eslint/eslint-plugin": "npm:^8.43.0"
