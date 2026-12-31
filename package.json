@@ -42,7 +42,7 @@
     "esbuild-register": "^3.3.3",
     "eslint": "^9.35.0",
     "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-prettier": "^5.5.4",
+    "eslint-plugin-prettier": "^5.5.7",
     "ky": "^1.10.0",
     "prettier": "^3.6.2",
     "prettier-plugin-organize-imports": "^4.2.0",
